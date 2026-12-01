@@ -1,0 +1,40 @@
+[
+  {
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "token": "3e6c716f363e15e020c032ba5a038d5bdd6913a1aefe2e10f8056d37d5e0bc77",
+    "urlPublica": "http://localhost:5173/publico/qr/3e6c716f363e15e020c032ba5a038d5bdd6913a1aefe2e10f8056d37d5e0bc77",
+    "activo": true,
+    "totalEscaneos": 0,
+    "ultimoEscaneo": null,
+    "_id": {
+      "$oid": "000000000000000000000601"
+    },
+    "createdAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000302"
+    },
+    "token": "c57eea3e5c8e574048e5d00c704f8e8d5e09cd81ae135ef3cc76b86a4b353af5",
+    "urlPublica": "http://localhost:5173/publico/qr/c57eea3e5c8e574048e5d00c704f8e8d5e09cd81ae135ef3cc76b86a4b353af5",
+    "activo": true,
+    "totalEscaneos": 0,
+    "ultimoEscaneo": null,
+    "_id": {
+      "$oid": "000000000000000000000602"
+    },
+    "createdAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    }
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "nombre": "Andrea",
+    "apellido": "Villacís",
+    "email": "administrador@rutacacao-demo.com",
+    "password": "$2b$10$D86SIptpLM/vWI.pJrmHfOsVXwiIk5AOXWPvZH.Xf9raBrAVb8sXe",
+    "rol": "administrador",
+    "activo": true,
+    "telefono": "0991234567",
+    "passwordCambiado": null,
+    "consentimiento": {
+      "version": "2026-10-25",
+      "fecha": {
+        "$date": "2026-10-26T17:00:00Z"
+      }
+    },
+    "_id": {
+      "$oid": "000000000000000000000101"
+    },
+    "createdAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    }
+  },
+  {
+    "nombre": "Carla",
+    "apellido": "Montesdeoca",
+    "email": "certificador@rutacacao-demo.com",
+    "password": "$2b$10$D86SIptpLM/vWI.pJrmHfOsVXwiIk5AOXWPvZH.Xf9raBrAVb8sXe",
+    "rol": "certificador",
+    "activo": true,
+    "telefono": "0987654321",
+    "passwordCambiado": null,
+    "consentimiento": {
+      "version": "2026-10-25",
+      "fecha": {
+        "$date": "2026-10-26T17:00:00Z"
+      }
+    },
+    "_id": {
+      "$oid": "000000000000000000000102"
+    },
+    "createdAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    }
+  },
+  {
+    "nombre": "Pedro",
+    "apellido": "Alvarado",
+    "email": "productor@rutacacao-demo.com",
+    "password": "$2b$10$D86SIptpLM/vWI.pJrmHfOsVXwiIk5AOXWPvZH.Xf9raBrAVb8sXe",
+    "rol": "productor",
+    "activo": true,
+    "telefono": "0961122334",
+    "passwordCambiado": null,
+    "consentimiento": {
+      "version": "2026-10-25",
+      "fecha": {
+        "$date": "2026-10-26T17:00:00Z"
+      }
+    },
+    "_id": {
+      "$oid": "000000000000000000000103"
+    },
+    "createdAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    }
+  },
+  {
+    "nombre": "María",
+    "apellido": "Zambrano",
+    "email": "productora2@rutacacao-demo.com",
+    "password": "$2b$10$D86SIptpLM/vWI.pJrmHfOsVXwiIk5AOXWPvZH.Xf9raBrAVb8sXe",
+    "rol": "productor",
+    "activo": true,
+    "telefono": "0975566778",
+    "passwordCambiado": null,
+    "consentimiento": {
+      "version": "2026-10-25",
+      "fecha": {
+        "$date": "2026-10-26T17:00:00Z"
+      }
+    },
+    "_id": {
+      "$oid": "000000000000000000000104"
+    },
+    "createdAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    }
+  }
+]

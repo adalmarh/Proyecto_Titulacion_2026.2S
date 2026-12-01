@@ -1,0 +1,48 @@
+[
+  {
+    "nombre": "Luis",
+    "apellido": "Cedeño",
+    "cedula": "1209876547",
+    "telefono": "0954433221",
+    "email": "solicitante@rutacacao-demo.com",
+    "password": "$2b$10$D86SIptpLM/vWI.pJrmHfOsVXwiIk5AOXWPvZH.Xf9raBrAVb8sXe",
+    "consentimiento": {
+      "version": "2026-10-25",
+      "fecha": {
+        "$date": "2026-10-26T17:00:00Z"
+      }
+    },
+    "rolSolicitado": "productor",
+    "provincia": "Los Ríos",
+    "canton": "Quevedo",
+    "parroquia": "Quevedo",
+    "direccion": "Recinto El Vergel",
+    "cantidadEstimadaKg": 1200,
+    "estadoGrano": "seco",
+    "fechaSiembra": {
+      "$date": "2025-01-15T17:00:00Z"
+    },
+    "fechaEstimadaCosecha": {
+      "$date": "2027-01-30T17:00:00Z"
+    },
+    "mensaje": "Deseo registrar mi finca para certificar mi cacao",
+    "estado": "pendiente",
+    "motivoRechazo": "",
+    "revisadoPor": null,
+    "avisoCorreo": {
+      "estado": null,
+      "fecha": null
+    },
+    "fechaRevision": null,
+    "usuarioCreado": null,
+    "_id": {
+      "$oid": "000000000000000000000701"
+    },
+    "createdAt": {
+      "$date": "2025-01-15T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2025-01-15T17:00:00Z"
+    }
+  }
+]

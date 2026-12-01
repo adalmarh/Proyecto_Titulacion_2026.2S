@@ -1,0 +1,324 @@
+[
+  {
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "tipo": "siembra",
+    "descripcion": "Siembra de plántulas de cacao Nacional en 1,5 ha",
+    "fecha": {
+      "$date": "2025-03-10T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "000000000000000000000401"
+    },
+    "createdAt": {
+      "$date": "2025-03-10T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-10T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "tipo": "fertilizacion",
+    "descripcion": "Abono orgánico (compost de cascarilla de cacao)",
+    "fecha": {
+      "$date": "2025-09-20T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "000000000000000000000402"
+    },
+    "createdAt": {
+      "$date": "2025-09-20T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2025-09-20T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "tipo": "control_fitosanitario",
+    "descripcion": "Poda sanitaria y retiro de mazorcas con monilia",
+    "fecha": {
+      "$date": "2026-04-12T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "000000000000000000000403"
+    },
+    "createdAt": {
+      "$date": "2026-04-12T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-04-12T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "tipo": "cosecha",
+    "descripcion": "Cosecha de mazorcas maduras y quiebre en la finca",
+    "fecha": {
+      "$date": "2026-09-18T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "000000000000000000000404"
+    },
+    "createdAt": {
+      "$date": "2026-09-18T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-18T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "tipo": "procesamiento",
+    "descripcion": "Fermentación de 5 días en cajones de madera con volteo cada 48 h",
+    "fecha": {
+      "$date": "2026-09-19T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "000000000000000000000405"
+    },
+    "createdAt": {
+      "$date": "2026-09-19T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-19T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "tipo": "procesamiento",
+    "descripcion": "Secado al sol en tendales durante 6 días hasta 7 % de humedad",
+    "fecha": {
+      "$date": "2026-09-24T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "000000000000000000000406"
+    },
+    "createdAt": {
+      "$date": "2026-09-24T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-09-24T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "tipo": "almacenamiento",
+    "descripcion": "Almacenado en sacos de yute sobre pallets, bodega ventilada",
+    "fecha": {
+      "$date": "2026-10-01T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "000000000000000000000407"
+    },
+    "createdAt": {
+      "$date": "2026-10-01T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-01T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "tipo": "control_calidad",
+    "descripcion": "Muestra tomada para el análisis de la NTE INEN 176",
+    "fecha": {
+      "$date": "2026-10-15T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "000000000000000000000408"
+    },
+    "createdAt": {
+      "$date": "2026-10-15T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-15T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000302"
+    },
+    "tipo": "siembra",
+    "descripcion": "Siembra de plántulas de cacao Nacional",
+    "fecha": {
+      "$date": "2025-03-10T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "000000000000000000000409"
+    },
+    "createdAt": {
+      "$date": "2025-03-10T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-10T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000302"
+    },
+    "tipo": "cosecha",
+    "descripcion": "Cosecha de la segunda floración",
+    "fecha": {
+      "$date": "2026-11-05T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "00000000000000000000040a"
+    },
+    "createdAt": {
+      "$date": "2026-11-05T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-05T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000302"
+    },
+    "tipo": "procesamiento",
+    "descripcion": "Fermentación de 5 días y secado al sol",
+    "fecha": {
+      "$date": "2026-11-06T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000103"
+    },
+    "ubicacion": "Finca El Paraíso, Vinces (Los Ríos)",
+    "_id": {
+      "$oid": "00000000000000000000040b"
+    },
+    "createdAt": {
+      "$date": "2026-11-06T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-06T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000303"
+    },
+    "tipo": "siembra",
+    "descripcion": "Siembra de cacao Nacional en 1 ha",
+    "fecha": {
+      "$date": "2025-06-02T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000104"
+    },
+    "ubicacion": "Finca Santa Rosa, Naranjal (Guayas)",
+    "_id": {
+      "$oid": "00000000000000000000040c"
+    },
+    "createdAt": {
+      "$date": "2025-06-02T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2025-06-02T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000303"
+    },
+    "tipo": "riego",
+    "descripcion": "Riego por gravedad en época seca",
+    "fecha": {
+      "$date": "2026-08-10T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000104"
+    },
+    "ubicacion": "Finca Santa Rosa, Naranjal (Guayas)",
+    "_id": {
+      "$oid": "00000000000000000000040d"
+    },
+    "createdAt": {
+      "$date": "2026-08-10T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-08-10T17:00:00Z"
+    }
+  },
+  {
+    "lote": {
+      "$oid": "000000000000000000000303"
+    },
+    "tipo": "fertilizacion",
+    "descripcion": "Fertilización con bocashi",
+    "fecha": {
+      "$date": "2026-10-05T17:00:00Z"
+    },
+    "responsable": {
+      "$oid": "000000000000000000000104"
+    },
+    "ubicacion": "Finca Santa Rosa, Naranjal (Guayas)",
+    "_id": {
+      "$oid": "00000000000000000000040e"
+    },
+    "createdAt": {
+      "$date": "2026-10-05T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-05T17:00:00Z"
+    }
+  }
+]

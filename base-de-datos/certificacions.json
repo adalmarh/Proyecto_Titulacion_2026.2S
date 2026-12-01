@@ -1,0 +1,133 @@
+[
+  {
+    "codigo": "CERT-2026-00001",
+    "lote": {
+      "$oid": "000000000000000000000301"
+    },
+    "solicitante": {
+      "$oid": "000000000000000000000101"
+    },
+    "certificador": {
+      "$oid": "000000000000000000000102"
+    },
+    "tipoCertificacion": "Calidad y trazabilidad del cacao fino de aroma (NTE INEN 176)",
+    "datosCertificacion": {
+      "observacionesInspeccion": "Finca con registros de fermentación y secado completos",
+      "resultadoInspeccion": "Cumple los requisitos de la NTE INEN 176:2021 para cacao fino de aroma",
+      "cumplimientoRequisitos": true,
+      "analisisInen": {
+        "norma": "NTE INEN 176:2021",
+        "humedad": 6.8,
+        "peso100Granos": 135,
+        "bienFermentados": 78,
+        "violetas": 12,
+        "pizarrosos": 5,
+        "mohosos": 0.5,
+        "defectuosos": 0.3,
+        "materialRelacionado": 0.5,
+        "materiaExtrana": 0.2,
+        "sinHumo": true,
+        "sinInfestacion": true,
+        "grado": 1,
+        "fechaAnalisis": {
+          "$date": "2026-10-15T00:00:00Z"
+        }
+      },
+      "redaccionAsistidaIA": false
+    },
+    "estado": "aprobada",
+    "fechaSolicitud": {
+      "$date": "2026-10-10T17:00:00Z"
+    },
+    "fechaInspeccion": {
+      "$date": "2026-10-12T17:00:00Z"
+    },
+    "fechaEmision": {
+      "$date": "2026-10-20T17:00:00Z"
+    },
+    "fechaVencimiento": {
+      "$date": "2027-10-20T17:00:00Z"
+    },
+    "observaciones": "Lote homogéneo, buen aroma floral",
+    "codigoVerificacion": "DemoVerif2026Lote1",
+    "firma": {
+      "firmada": false,
+      "tipo": "",
+      "firmante": "",
+      "identificacion": "",
+      "emisor": "",
+      "autofirmado": false,
+      "fechaFirma": null,
+      "certificadoHasta": null,
+      "sha256": "",
+      "sello": "",
+      "codigoFirma": "",
+      "version": null,
+      "fechaCarga": null,
+      "subidoPor": null
+    },
+    "activo": true,
+    "_id": {
+      "$oid": "000000000000000000000501"
+    },
+    "createdAt": {
+      "$date": "2026-10-10T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-10T17:00:00Z"
+    }
+  },
+  {
+    "codigo": "CERT-2026-00002",
+    "lote": {
+      "$oid": "000000000000000000000302"
+    },
+    "solicitante": {
+      "$oid": "000000000000000000000101"
+    },
+    "certificador": {
+      "$oid": "000000000000000000000102"
+    },
+    "tipoCertificacion": "Calidad y trazabilidad del cacao fino de aroma (NTE INEN 176)",
+    "datosCertificacion": {
+      "cumplimientoRequisitos": false,
+      "analisisInen": {
+        "grado": null
+      },
+      "redaccionAsistidaIA": false
+    },
+    "estado": "en_revision",
+    "fechaSolicitud": {
+      "$date": "2026-11-10T17:00:00Z"
+    },
+    "fechaInspeccion": {
+      "$date": "2026-11-12T17:00:00Z"
+    },
+    "firma": {
+      "firmada": false,
+      "tipo": "",
+      "firmante": "",
+      "identificacion": "",
+      "emisor": "",
+      "autofirmado": false,
+      "fechaFirma": null,
+      "certificadoHasta": null,
+      "sha256": "",
+      "sello": "",
+      "codigoFirma": "",
+      "version": null,
+      "fechaCarga": null,
+      "subidoPor": null
+    },
+    "activo": true,
+    "_id": {
+      "$oid": "000000000000000000000502"
+    },
+    "createdAt": {
+      "$date": "2026-11-10T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-11-10T17:00:00Z"
+    }
+  }
+]

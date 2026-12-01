@@ -13,7 +13,8 @@
     "completar-ubicaciones": "node scripts/completarUbicacionProductores.js",
     "convertir-cantidades": "node scripts/convertirCantidadesLotes.js",
     "copiar-base": "node scripts/copiarBaseDatos.js",
-    "unificar-tipo": "node scripts/unificarTipoCertificacion.js"
+    "unificar-tipo": "node scripts/unificarTipoCertificacion.js",
+    "datos-demo": "node scripts/datosDemostracion.js"
   },
   "keywords": [],
   "author": "",

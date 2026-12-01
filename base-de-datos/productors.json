@@ -1,0 +1,76 @@
+[
+  {
+    "nombre": "Pedro",
+    "apellido": "Alvarado",
+    "cedula": "1204567893",
+    "telefono": "0961122334",
+    "email": "productor@rutacacao-demo.com",
+    "direccion": "Recinto La Esperanza, vía a Ventanas km 4",
+    "ubicacion": {
+      "provincia": "Los Ríos",
+      "canton": "Vinces",
+      "parroquia": "Vinces",
+      "descripcion": "Finca El Paraíso, junto a la escuela del recinto"
+    },
+    "produccion": {
+      "cantidadEstimadaKg": 1500,
+      "estadoGrano": "seco",
+      "fechaSiembra": {
+        "$date": "2025-03-10T17:00:00Z"
+      },
+      "fechaEstimadaCosecha": {
+        "$date": "2026-09-15T17:00:00Z"
+      }
+    },
+    "usuario": {
+      "$oid": "000000000000000000000103"
+    },
+    "activo": true,
+    "_id": {
+      "$oid": "000000000000000000000201"
+    },
+    "createdAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    }
+  },
+  {
+    "nombre": "María",
+    "apellido": "Zambrano",
+    "cedula": "0912345675",
+    "telefono": "0975566778",
+    "email": "productora2@rutacacao-demo.com",
+    "direccion": "Recinto San Pedro, vía Naranjal",
+    "ubicacion": {
+      "provincia": "Guayas",
+      "canton": "Naranjal",
+      "parroquia": "Naranjal",
+      "descripcion": "Finca Santa Rosa, entrada frente a la piladora"
+    },
+    "produccion": {
+      "cantidadEstimadaKg": 900,
+      "estadoGrano": "baba",
+      "fechaSiembra": {
+        "$date": "2025-06-02T17:00:00Z"
+      },
+      "fechaEstimadaCosecha": {
+        "$date": "2027-02-20T17:00:00Z"
+      }
+    },
+    "usuario": {
+      "$oid": "000000000000000000000104"
+    },
+    "activo": true,
+    "_id": {
+      "$oid": "000000000000000000000202"
+    },
+    "createdAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2026-10-26T17:00:00Z"
+    }
+  }
+]

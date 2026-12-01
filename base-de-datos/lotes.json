@@ -1,0 +1,110 @@
+[
+  {
+    "codigo": "LOT-2026-0001",
+    "producto": "Cacao fino de aroma",
+    "descripcion": "Cacao Nacional fino de aroma, fermentado 5 días en cajones y secado al sol",
+    "productor": {
+      "$oid": "000000000000000000000201"
+    },
+    "ubicacion": {
+      "provincia": "Los Ríos",
+      "canton": "Vinces",
+      "parroquia": "Vinces",
+      "descripcion": "Finca El Paraíso, junto a la escuela del recinto"
+    },
+    "fechaSiembra": {
+      "$date": "2025-03-10T17:00:00Z"
+    },
+    "fechaEstimadaCosecha": {
+      "$date": "2026-09-15T17:00:00Z"
+    },
+    "fechaCosecha": {
+      "$date": "2026-09-18T17:00:00Z"
+    },
+    "cantidad": 1500,
+    "unidad": "kg",
+    "estadoGrano": "seco",
+    "estado": "almacenado",
+    "activo": true,
+    "_id": {
+      "$oid": "000000000000000000000301"
+    },
+    "createdAt": {
+      "$date": "2025-03-10T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-10T17:00:00Z"
+    }
+  },
+  {
+    "codigo": "LOT-2026-0002",
+    "producto": "Cacao fino de aroma",
+    "descripcion": "Segunda cosecha del año, cacao Nacional",
+    "productor": {
+      "$oid": "000000000000000000000201"
+    },
+    "ubicacion": {
+      "provincia": "Los Ríos",
+      "canton": "Vinces",
+      "parroquia": "Vinces",
+      "descripcion": "Finca El Paraíso, junto a la escuela del recinto"
+    },
+    "fechaSiembra": {
+      "$date": "2025-03-10T17:00:00Z"
+    },
+    "fechaEstimadaCosecha": {
+      "$date": "2026-11-01T17:00:00Z"
+    },
+    "fechaCosecha": {
+      "$date": "2026-11-05T17:00:00Z"
+    },
+    "cantidad": 800,
+    "unidad": "kg",
+    "estadoGrano": "seco",
+    "estado": "cosechado",
+    "activo": true,
+    "_id": {
+      "$oid": "000000000000000000000302"
+    },
+    "createdAt": {
+      "$date": "2025-03-10T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-10T17:00:00Z"
+    }
+  },
+  {
+    "codigo": "LOT-2026-0003",
+    "producto": "Cacao fino de aroma",
+    "descripcion": "Cacao Nacional en baba, en desarrollo",
+    "productor": {
+      "$oid": "000000000000000000000202"
+    },
+    "ubicacion": {
+      "provincia": "Guayas",
+      "canton": "Naranjal",
+      "parroquia": "Naranjal",
+      "descripcion": "Finca Santa Rosa, entrada frente a la piladora"
+    },
+    "fechaSiembra": {
+      "$date": "2025-06-02T17:00:00Z"
+    },
+    "fechaEstimadaCosecha": {
+      "$date": "2027-02-20T17:00:00Z"
+    },
+    "cantidad": 900,
+    "unidad": "kg",
+    "estadoGrano": "baba",
+    "estado": "en_produccion",
+    "activo": true,
+    "_id": {
+      "$oid": "000000000000000000000303"
+    },
+    "createdAt": {
+      "$date": "2025-06-02T17:00:00Z"
+    },
+    "updatedAt": {
+      "$date": "2025-06-02T17:00:00Z"
+    }
+  }
+]
